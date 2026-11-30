@@ -80,31 +80,11 @@
         .start-bild {
             background-color: #f8faf5;
             border-radius: 24px;
-            padding: 40px 25px;
-            text-align: center;
+            padding: 18px 15px;
             min-width: 290px;
         }
 
-        .start-bild p { margin-bottom: 0; font-size: 14px; }
-        .napf-reihe { display: flex; justify-content: center; gap: 12px; }
-
-        /* Die drei Näpfe */
-        .napf {
-            width: 85px;
-            height: 85px;
-            border-radius: 50%;
-            background-color: #b7cbb5;
-            border: 9px solid #6d8d71;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #547358;
-            font-size: 30px;
-            font-weight: bold;
-        }
-
-        .napf.beige { background-color: #eee0c5; border-color: #c4af8d; color: #b39b75; }
-        .napf.hell { background-color: #d8e6d0; border-color: #93b08e; color: #789a76; }
+        .start-bild img { width: 100%; max-width: 350px; display: block; }
 
         /* Vorteile und Produkte */
         .karten {
@@ -125,7 +105,7 @@
         .karte p { color: #526057; margin-bottom: 0; }
         .produkte { background-color: #eef2ea; }
         .produktbild { display: flex; justify-content: center; margin-bottom: 22px; }
-        .hinweis { font-size: 13px; color: #637064; margin-top: 25px; }
+        .produktbild img { width: 110px; height: 110px; object-fit: contain; }
 
         /* Video und Terminbuchung */
         .video-box {
@@ -191,12 +171,7 @@
                 <a class="button" href="#set">Unser Konzept entdecken</a>
             </div>
             <div class="start-bild">
-                <div class="napf-reihe">
-                    <div class="napf">|||</div>
-                    <div class="napf beige">≈</div>
-                    <div class="napf hell">◎</div>
-                </div>
-                <p>Drei unterschiedliche Strukturen – ein Set</p>
+                <img src="napfwerk-logo.png" alt="Napfwerk-Logo: Katze und Hund am Futternapf">
             </div>
         </div>
     </section>
@@ -236,23 +211,21 @@
 
             <div class="karten">
                 <div class="karte">
-                    <div class="produktbild"><div class="napf">|||</div></div>
-                    <h3>1. Linien</h3>
-                    <p>Gerade Erhöhungen bilden verschiedene Bereiche für das Futter.</p>
+                    <div class="produktbild"><img src="napf-stegmuster-blau.png" alt="Blauer Anti-Schling-Napf mit Stegmuster"></div>
+                    <h3>1. Stegmuster</h3>
+                    <p>Unterschiedlich angeordnete Stege bilden verschiedene Bereiche für das Futter.</p>
                 </div>
                 <div class="karte">
-                    <div class="produktbild"><div class="napf beige">≈</div></div>
-                    <h3>2. Wellen</h3>
-                    <p>Geschwungene Formen sorgen für eine andere Anordnung des Futters.</p>
+                    <div class="produktbild"><img src="napf-wellenmuster-weiss.png" alt="Weißer Anti-Schling-Napf mit Wellenmuster"></div>
+                    <h3>2. Wellenmuster</h3>
+                    <p>Geschwungene Erhöhungen sorgen für eine andere Anordnung des Futters.</p>
                 </div>
                 <div class="karte">
-                    <div class="produktbild"><div class="napf hell">◎</div></div>
-                    <h3>3. Ringe</h3>
-                    <p>Runde Vertiefungen ergänzen das Set um eine dritte Variante.</p>
+                    <div class="produktbild"><img src="napf-spiralmuster-gruen.png" alt="Grüner Anti-Schling-Napf mit Spiralmuster"></div>
+                    <h3>3. Spiralmuster</h3>
+                    <p>Eine spiralförmige Struktur ergänzt das Set um eine dritte Variante.</p>
                 </div>
             </div>
-            <p class="hinweis">Hinweis: Die Darstellungen sind vereinfacht. Napfwerk ist
-            eine Startup-Idee im Rahmen unseres Hochschulprojekts, kein bereits getestetes Produkt.</p>
         </div>
     </section>
 
@@ -284,7 +257,7 @@
     </section>
 
     <footer>
-        Napfwerk – Startup-Konzept im Rahmen des Moduls Projektmanagement.
+        Napfwerk – Startup-Konzept im Rahmen eines Hochschulprojekts.
     </footer>
 </body>
 </html>
