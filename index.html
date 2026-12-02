@@ -118,7 +118,24 @@
         }
 
         .video-box p { margin: 0; color: #526057; }
-        .video-box iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; }
+        /* Hochformat-Video */
+.video-rahmen {
+    width: 100%;
+    max-width: 315px;
+    aspect-ratio: 9 / 16;
+    margin: 28px auto 0;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.video-rahmen iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
         .kontakt { background-color: #315743; color: white; text-align: center; }
         .kontakt p { color: #e1eae0; }
         .kontakt .button { background-color: white; color: #315743; }
@@ -229,22 +246,30 @@
         </div>
     </section>
 
-    <!-- Hier kommt später das selbstgedrehte YouTube-Video hin -->
-    <section id="video">
-        <div class="inhalt">
-            <h2>Unser Pitch-Video</h2>
-            <p class="beschreibung">In unserem kurzen Video stellen wir Napfwerk und
-            die Idee hinter dem Rotationsset vor.</p>
-            
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/6OeM_47vuCQ?si=Nz_4SnsE2l1-Owya" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    
+<!-- Unser Pitch-Video -->
+<section id="video">
+    <div class="inhalt">
+        <h2>Unser Pitch-Video</h2>
 
-                <!-- Wenn das Video fertig ist, den Text oben durch diesen Code ersetzen:
-                <iframe src="https://www.youtube.com/embed/VIDEO_ID_HIER"
-                    title="Napfwerk Pitch-Video" allowfullscreen></iframe>
-                -->
-            
+        <p class="beschreibung">
+            In unserem kurzen Video stellen wir Napfwerk und
+            die Idee hinter dem Rotationsset vor.
+        </p>
+
+        <div class="video-rahmen">
+            <iframe
+                src="https://www.youtube.com/embed/6OeM_47vuCQ"
+                title="Napfwerk Pitch-Video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
         </div>
-    </section>
+    </div>
+</section>
+
 
     <!-- Terminbuchung über Calendly -->
     <section class="kontakt" id="kontakt">
